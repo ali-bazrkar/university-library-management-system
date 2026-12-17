@@ -5,8 +5,8 @@
 ## اجرا
 
 1. **باینری آماده:** فایل مناسب سیستم‌عامل را از `release/` اجرا کنید (ویندوز: دوبار کلیک روی `.exe`؛ لینوکس: `chmod +x` سپس اجرا). سپس http://localhost:8080 را باز کنید.
-2. **با Go:** `make run` (فقط Go لازم است).
-3. **با Docker:** `docker compose up --build`.
+2. **با گولنگ:** `make run` (فقط Go لازم است).
+3. **با داکر:** `docker compose up --build`.
 
 حساب‌های نمونه: مدیر `admin` / `admin123` — عضو `ali` / `member123`
 
