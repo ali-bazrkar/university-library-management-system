@@ -77,6 +77,9 @@ func (r *BookRepo) Update(ctx context.Context, book *domain.Book) error {
 }
 
 func (r *BookRepo) Delete(ctx context.Context, id int64) error {
+	if _, err := r.db.ExecContext(ctx, `DELETE FROM loans WHERE book_id = ? AND is_returned = 1`, id); err != nil {
+		return err
+	}
 	res, err := r.db.ExecContext(ctx, `DELETE FROM books WHERE id = ?`, id)
 	if err != nil {
 		return err
