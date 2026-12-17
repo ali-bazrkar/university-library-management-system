@@ -1,0 +1,15 @@
+services:
+  library:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - library-data:/data
+    environment:
+      APP_SECRET: change-me-in-production
+      NO_BROWSER: "1"
+      DB_PATH: /data/library.db
+    restart: unless-stopped
+
+volumes:
+  library-data:
